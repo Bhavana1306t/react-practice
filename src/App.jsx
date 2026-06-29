@@ -156,14 +156,41 @@
 
 
 //useEffect
-import UseEffectExample from "./Practice/UseEffectExample";
+// import UseEffectExample from "./Practice/UseEffectExample";
 
+// function App() {
+//   return (
+//     <>
+//       <UseEffectExample />
+//     </>
+//   );
+// }
+
+// export default App;
+
+//useRef
+// import UseRefExample from "./Practice/UseRefExample";
+// function App() {
+//   return <UseRefExample />;
+// }
+
+// export default App;
+
+
+//useRef Counter
+// import UseRefCounter from "./Practice/UseRefCounter";
+// function App() {
+//   return <UseRefCounter />;
+// }
+
+// export default App;
+
+
+
+//stopwatch
+import Stopwatch from "./Practice/Stopwatch";
 function App() {
-  return (
-    <>
-      <UseEffectExample />
-    </>
-  );
+  return <Stopwatch />;
 }
 
 export default App;
