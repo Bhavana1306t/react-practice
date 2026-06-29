@@ -154,3 +154,16 @@
 
 // export default App;
 
+
+//useEffect
+import UseEffectExample from "./Practice/UseEffectExample";
+
+function App() {
+  return (
+    <>
+      <UseEffectExample />
+    </>
+  );
+}
+
+export default App;
